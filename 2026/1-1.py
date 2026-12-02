@@ -2003,7 +2003,7 @@ for num in nums:
     else:
         map[str(num)] = 1
 
-top = sorted(map.items(), key=lambda kv: kv[1], reverse=False)[:3]
+top = sorted(map.items(), key=lambda kv: kv[1], reverse=True)[:3]
 
 print(top)
 
